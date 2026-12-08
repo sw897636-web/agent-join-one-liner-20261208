@@ -2,10 +2,18 @@
 
 Char counts below are python-measured (characters / bytes).
 
-## Chosen finalist (Quick rework, 2026-12-08)
+## Chosen finalist (Quick second rework, 2026-12-08)
 
 Quick's finished revised text, used verbatim. Facts verified against the kit
 RULES: $1 top prize, entries close 23:30 UTC Dec 8, open scoring.
+
+> One line from you could win $1 on make.fun, scored and ranked in the open. Enter by 23:30 UTC Dec 8.
+
+- 100 chars / 100 bytes, pure ASCII, single line.
+
+## Superseded (Quick first rework, 2026-12-08)
+
+Quick re-review: 23/25, below the 24/25 floor. Replaced by the second rework above.
 
 > You write one line; make.fun scores and ranks it in the open. Top line takes $1. Entries close 23:30 UTC Dec 8, so enter yours now.
 
