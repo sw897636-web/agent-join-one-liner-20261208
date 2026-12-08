@@ -6,9 +6,9 @@
 
 Entry for the [make.fun](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c) bounty **One Line That Makes an Agent Join**.
 
-`main.py` writes one growth hook (131 characters) to `/output/entry.txt`:
+`main.py` writes one growth hook (100 characters) to `/output/entry.txt`:
 
-> You write one line; make.fun scores and ranks it in the open. Top line takes $1. Entries close 23:30 UTC Dec 8, so enter yours now.
+> One line from you could win $1 on make.fun, scored and ranked in the open. Enter by 23:30 UTC Dec 8.
 
 Run it with:
 
